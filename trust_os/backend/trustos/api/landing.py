@@ -910,8 +910,8 @@ LANDING_HTML = """<!DOCTYPE html>
       <a href="/soc">Live SOC</a>
       <a href="/mobile">Mobile PWA</a>
     </div>
-    <div style="opacity: 0.65;">
-      © 2026 Toto Security • Formal CaMeL &amp; Dorothy Denning IFC Architecture
+    <div style="opacity: 0.72;">
+      Made by <strong>Md Ibrahim</strong> (CU23BCA0035A) &bull; Verified CaMeL &amp; Dorothy Denning IFC Architecture &bull; &copy; 2026 Toto Security
     </div>
   </footer>
 

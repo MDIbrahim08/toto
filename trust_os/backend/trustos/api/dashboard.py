@@ -1352,6 +1352,9 @@ DASHBOARD_HTML = """<!DOCTYPE html>
     <button class="doodle-btn doodle-btn-primary" onclick="toggleFullscreen()">
       Fullscreen
     </button>
+    <span style="margin-left: auto; font-size: 12px; font-weight: 600; color: var(--ink-secondary);">
+      Made by Md Ibrahim &bull; Verified TrustOS Kernel
+    </span>
   </footer>
 
   <!-- LLM Key Modal -->
