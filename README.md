@@ -9,13 +9,14 @@
 
 ---
 
-## Product Launch Demo (With Audio)
+## Live Deployment & Product Launch Demo (With Audio)
 
-> Auto-playing preview below. **[Watch Full Video with Sound in Browser](https://mdibrahim08.github.io/toto/)**
+> **Live Site:** **[https://toto-trustos.netlify.app](https://toto-trustos.netlify.app)**  
+> Auto-playing preview below. **[Watch Full Video with Sound on Netlify](https://toto-trustos.netlify.app/video)**
 
-[![TrustOS & Toto Product Demo](trust_os/demo_preview.gif)](https://mdibrahim08.github.io/toto/)
+[![TrustOS & Toto Product Demo](trust_os/demo_preview.gif)](https://toto-trustos.netlify.app/video)
 
-*(Watch with sound: [Open Browser Video Player](https://mdibrahim08.github.io/toto/) &bull; Direct MP4: [TrustOS_Product_Demo.mp4](https://github.com/MDIbrahim08/toto/raw/main/trust_os/TrustOS_Product_Demo.mp4))*
+*(Watch with sound: [toto-trustos.netlify.app/video](https://toto-trustos.netlify.app/video) &bull; Direct MP4: [TrustOS_Product_Demo.mp4](https://toto-trustos.netlify.app/product-demo.mp4))*
 
 ---
 
