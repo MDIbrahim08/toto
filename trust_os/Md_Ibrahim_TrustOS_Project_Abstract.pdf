@@ -1,0 +1,140 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2920 >>
+stream
+BT
+/F2 11 Tf
+34 745 Td
+(TRUSTOS: AN ON-DEVICE AI GUARDIAN FOR DAILY SMARTPHONE SECURITY & SCAM MITIGATION) Tj
+/F1 8.5 Tf
+0 -13 Td
+(Final Year Degree Research Abstract & Capstone Proposal | 100% Free & Open-Source Stack) Tj
+/F2 8.5 Tf
+0 -11 Td
+(Candidate: Md Ibrahim (CU23BCA0035A) | Guide: Prof. Anuradha | Submitted To: Dr. Bharath) Tj
+/F1 8 Tf
+0 -10 Td
+(Zero-Permission Architecture: Bypassing Bank/Gmail API Limits via Notification Interception) Tj
+0 -9 Td
+(--------------------------------------------------------------------------------) Tj
+/F2 9.5 Tf
+0 -14 Td
+(1. EXECUTIVE ABSTRACT) Tj
+/F1 8 Tf
+0 -11 Td
+(Everyday smartphone users face severe financial loss from psychological social engineering:) Tj
+0 -11 Td
+(fake electricity disconnections, courier fraud, exposed OTPs, and impulsive UPI transfers under) Tj
+0 -11 Td
+(call pressure. However, real-world deployment normally stalls because commercial banks strictly) Tj
+0 -11 Td
+(forbid third-party API integration, and Gmail requires costly enterprise security audits.) Tj
+0 -11 Td
+(This project presents TrustOS (CognitiveShield): an on-device AI guardian featuring a Zero-API,) Tj
+0 -11 Td
+(Non-Invasive Architecture. Instead of requesting restricted banking or Gmail permissions, TrustOS) Tj
+0 -11 Td
+(leverages Android's official NotificationListenerService to intercept incoming notification banners) Tj
+0 -11 Td
+(across SMS and apps, pairing this with a SYSTEM_ALERT_WINDOW floating overlay and upi://pay) Tj
+0 -11 Td
+(intent verification. Operating via a Screening Agent (extracting psychological manipulation cues)) Tj
+0 -11 Td
+(and a Mindful Guardian (triggering a 10s Cognitive Cool-Down reflection timer), TrustOS achieves) Tj
+0 -11 Td
+(complete platform feasibility with zero cloud fees ($0.00).) Tj
+0 -4.5 Td
+/F2 9.5 Tf
+0 -14 Td
+(2. ZERO-API ARCHITECTURE: SOLVING THE PERMISSION BOTTLENECK) Tj
+/F1 8 Tf
+0 -10.5 Td
+(- No Gmail API Required: Passive interception via Android's NotificationListenerService.) Tj
+0 -10.5 Td
+(- No Banking API Required: Inspects upi://pay payment intents before banking apps open.) Tj
+0 -10.5 Td
+(- No Risky READ_SMS Permission: Captures notification text natively without Play Store flags.) Tj
+0 -10.5 Td
+(- Floating Cognitive Cool-Down: Uses SYSTEM_ALERT_WINDOW to show calming reflection overlays.) Tj
+0 -4.5 Td
+/F2 9.5 Tf
+0 -14 Td
+(3. FIVE MIND-BLOWING PSYCHOLOGICAL DEFENSE FEATURES) Tj
+/F1 8 Tf
+0 -10.5 Td
+(1. Cognitive Cool-Down & Panic Interrupter: 10s calming reflection timer breaks panic.) Tj
+0 -10.5 Td
+(2. Linguistic Manipulation X-Ray Heatmap: Dissects artificial urgency, authority, and traps.) Tj
+0 -10.5 Td
+(3. Biometric Mirror & UPI Deep-Link Friction: Questions user intent before unverified UPI transfers.) Tj
+0 -10.5 Td
+(4. Secure OTP Vault with 60s Self-Destruct Mask: Automatically hides OTPs from notification previews.) Tj
+0 -10.5 Td
+(5. Family Shield Reassurance Network: Silently alerts designated family when elders are targeted.) Tj
+0 -4.5 Td
+/F2 9.5 Tf
+0 -14 Td
+(4. SYSTEM WORKFLOW & 100% FREE LOCAL ARCHITECTURE) Tj
+/F1 8 Tf
+0 -10.5 Td
+(Incoming Event -> NotificationListenerService -> Behavioral Scanner -> If Scam: Cool-Down Overlay ->) Tj
+0 -10.5 Td
+(If Payment: Biometric Mirror -> Dispatches Family Reassurance Notice.) Tj
+0 -10.5 Td
+(Runs locally on standard laptops/phones using Ollama (Llama-3.2) with zero API costs ($0.00).) Tj
+0 -4.5 Td
+/F2 9.5 Tf
+0 -14 Td
+(5. 12-WEEK IMPLEMENTATION ROADMAP & DELIVERABLES) Tj
+/F1 8 Tf
+0 -10.5 Td
+(- Weeks 1-3: NotificationListenerService implementation capturing SMS and WhatsApp alerts.) Tj
+0 -10.5 Td
+(- Weeks 4-6: NLP urgency classifier detecting panic, fear, and authority cues in notifications.) Tj
+0 -10.5 Td
+(- Weeks 7-9: Calming intervention screen with 10s reflection timer and manipulation heatmap.) Tj
+0 -10.5 Td
+(- Weeks 10-11: upi://pay intent interceptor and silent family reassurance alert ping.) Tj
+0 -10.5 Td
+(- Week 12: Benchmark evaluation with 50+ real scam cases, thesis documentation, and viva prep.) Tj
+0 -4.5 Td
+/F2 9.5 Tf
+0 -14 Td
+(6. CONCLUSION) Tj
+/F1 8 Tf
+0 -11 Td
+(TrustOS proves that AI personal assistants can directly protect everyday users from real) Tj
+0 -11 Td
+(psychological manipulation, panic scams, and financial loss with complete privacy and zero cost.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000244 00000 n 
+0000003230 00000 n 
+0000003296 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3367
+%%EOF

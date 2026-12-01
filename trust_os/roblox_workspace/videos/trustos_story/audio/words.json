@@ -1,0 +1,1362 @@
+[
+{
+"word": "My",
+"start": 0.0,
+"end": 0.156
+},
+{
+"word": "grandpa",
+"start": 0.156,
+"end": 0.434
+},
+{
+"word": "tapped",
+"start": 0.434,
+"end": 0.643
+},
+{
+"word": "one",
+"start": 0.643,
+"end": 0.834
+},
+{
+"word": "fake",
+"start": 0.834,
+"end": 0.99
+},
+{
+"word": "electricity",
+"start": 1.129,
+"end": 1.389
+},
+{
+"word": "message,",
+"start": 1.389,
+"end": 1.685
+},
+{
+"word": "and",
+"start": 1.746,
+"end": 1.911
+},
+{
+"word": "a",
+"start": 1.911,
+"end": 2.032
+},
+{
+"word": "giant",
+"start": 2.032,
+"end": 2.223
+},
+{
+"word": "padlock",
+"start": 2.223,
+"end": 2.518
+},
+{
+"word": "slammed",
+"start": 2.518,
+"end": 2.744
+},
+{
+"word": "onto",
+"start": 2.744,
+"end": 2.935
+},
+{
+"word": "his",
+"start": 2.935,
+"end": 3.074
+},
+{
+"word": "entire",
+"start": 3.074,
+"end": 3.369
+},
+{
+"word": "bank",
+"start": 3.369,
+"end": 3.543
+},
+{
+"word": "vault!",
+"start": 3.543,
+"end": 3.769
+},
+{
+"word": "You",
+"start": 4.029,
+"end": 4.064
+},
+{
+"word": "see,",
+"start": 4.064,
+"end": 4.273
+},
+{
+"word": "in",
+"start": 4.394,
+"end": 4.481
+},
+{
+"word": "our",
+"start": 4.481,
+"end": 4.603
+},
+{
+"word": "world,",
+"start": 4.603,
+"end": 4.794
+},
+{
+"word": "every",
+"start": 4.967,
+"end": 5.072
+},
+{
+"word": "panic",
+"start": 5.072,
+"end": 5.28
+},
+{
+"word": "message",
+"start": 5.28,
+"end": 5.506
+},
+{
+"word": "on",
+"start": 5.506,
+"end": 5.662
+},
+{
+"word": "your",
+"start": 5.662,
+"end": 5.766
+},
+{
+"word": "phone",
+"start": 5.766,
+"end": 5.905
+},
+{
+"word": "is",
+"start": 5.905,
+"end": 6.027
+},
+{
+"word": "a",
+"start": 6.027,
+"end": 6.148
+},
+{
+"word": "literal",
+"start": 6.148,
+"end": 6.305
+},
+{
+"word": "monster",
+"start": 6.305,
+"end": 6.565
+},
+{
+"word": "trying",
+"start": 6.565,
+"end": 6.808
+},
+{
+"word": "to",
+"start": 6.808,
+"end": 6.93
+},
+{
+"word": "trick",
+"start": 6.93,
+"end": 7.052
+},
+{
+"word": "your",
+"start": 7.052,
+"end": 7.173
+},
+{
+"word": "thumb.",
+"start": 7.173,
+"end": 7.399
+},
+{
+"word": "My",
+"start": 7.625,
+"end": 7.729
+},
+{
+"word": "friend",
+"start": 7.729,
+"end": 7.885
+},
+{
+"word": "Sam",
+"start": 7.885,
+"end": 8.076
+},
+{
+"word": "got",
+"start": 8.076,
+"end": 8.215
+},
+{
+"word": "a",
+"start": 8.215,
+"end": 8.337
+},
+{
+"word": "fake",
+"start": 8.337,
+"end": 8.476
+},
+{
+"word": "courier",
+"start": 8.476,
+"end": 8.684
+},
+{
+"word": "text",
+"start": 8.684,
+"end": 8.945
+},
+{
+"word": "and",
+"start": 8.945,
+"end": 9.118
+},
+{
+"word": "lost",
+"start": 9.118,
+"end": 9.257
+},
+{
+"word": "his",
+"start": 9.257,
+"end": 9.396
+},
+{
+"word": "whole",
+"start": 9.396,
+"end": 9.553
+},
+{
+"word": "gaming",
+"start": 9.553,
+"end": 9.796
+},
+{
+"word": "PC!",
+"start": 9.796,
+"end": 10.039
+},
+{
+"word": "Even",
+"start": 10.369,
+"end": 10.543
+},
+{
+"word": "my",
+"start": 10.543,
+"end": 10.716
+},
+{
+"word": "teacher",
+"start": 10.716,
+"end": 10.907
+},
+{
+"word": "almost",
+"start": 10.907,
+"end": 11.168
+},
+{
+"word": "wired",
+"start": 11.168,
+"end": 11.428
+},
+{
+"word": "fifty",
+"start": 11.428,
+"end": 11.654
+},
+{
+"word": "thousand",
+"start": 11.654,
+"end": 11.949
+},
+{
+"word": "rupees",
+"start": 11.949,
+"end": 12.21
+},
+{
+"word": "to",
+"start": 12.21,
+"end": 12.332
+},
+{
+"word": "a",
+"start": 12.332,
+"end": 12.471
+},
+{
+"word": "fake",
+"start": 12.471,
+"end": 12.54
+},
+{
+"word": "police",
+"start": 12.54,
+"end": 12.748
+},
+{
+"word": "officer!",
+"start": 12.748,
+"end": 13.078
+},
+{
+"word": "And",
+"start": 13.269,
+"end": 13.374
+},
+{
+"word": "banks",
+"start": 13.374,
+"end": 13.547
+},
+{
+"word": "won't",
+"start": 13.547,
+"end": 13.704
+},
+{
+"word": "give",
+"start": 13.704,
+"end": 13.86
+},
+{
+"word": "AI",
+"start": 13.86,
+"end": 14.068
+},
+{
+"word": "apps",
+"start": 14.068,
+"end": 14.207
+},
+{
+"word": "any",
+"start": 14.207,
+"end": 14.416
+},
+{
+"word": "APIs",
+"start": 14.416,
+"end": 14.659
+},
+{
+"word": "to",
+"start": 14.659,
+"end": 14.867
+},
+{
+"word": "help",
+"start": 14.867,
+"end": 14.972
+},
+{
+"word": "us.",
+"start": 14.972,
+"end": 15.18
+},
+{
+"word": "That's",
+"start": 15.388,
+"end": 15.545
+},
+{
+"word": "why",
+"start": 15.545,
+"end": 15.632
+},
+{
+"word": "I",
+"start": 15.632,
+"end": 15.753
+},
+{
+"word": "built",
+"start": 15.753,
+"end": 15.875
+},
+{
+"word": "Toto,",
+"start": 15.875,
+"end": 16.083
+},
+{
+"word": "a",
+"start": 16.222,
+"end": 16.344
+},
+{
+"word": "tiny",
+"start": 16.344,
+"end": 16.517
+},
+{
+"word": "orange",
+"start": 16.517,
+"end": 16.778
+},
+{
+"word": "guardian",
+"start": 16.778,
+"end": 17.021
+},
+{
+"word": "who",
+"start": 17.021,
+"end": 17.177
+},
+{
+"word": "sits",
+"start": 17.177,
+"end": 17.351
+},
+{
+"word": "right",
+"start": 17.351,
+"end": 17.525
+},
+{
+"word": "on",
+"start": 17.525,
+"end": 17.646
+},
+{
+"word": "your",
+"start": 17.646,
+"end": 17.751
+},
+{
+"word": "notification",
+"start": 17.751,
+"end": 18.15
+},
+{
+"word": "bar!",
+"start": 18.15,
+"end": 18.428
+},
+{
+"word": "Last",
+"start": 18.636,
+"end": 18.793
+},
+{
+"word": "Tuesday,",
+"start": 18.793,
+"end": 19.071
+},
+{
+"word": "a",
+"start": 19.192,
+"end": 19.331
+},
+{
+"word": "shady",
+"start": 19.331,
+"end": 19.505
+},
+{
+"word": "villain",
+"start": 19.505,
+"end": 19.696
+},
+{
+"word": "sent",
+"start": 19.696,
+"end": 19.904
+},
+{
+"word": "my",
+"start": 19.904,
+"end": 20.061
+},
+{
+"word": "grandpa",
+"start": 20.061,
+"end": 20.338
+},
+{
+"word": "a",
+"start": 20.338,
+"end": 20.477
+},
+{
+"word": "bright",
+"start": 20.477,
+"end": 20.599
+},
+{
+"word": "red",
+"start": 20.599,
+"end": 20.738
+},
+{
+"word": "text.",
+"start": 20.738,
+"end": 20.998
+},
+{
+"word": "\"URGENT!",
+"start": 21.242,
+"end": 21.537
+},
+{
+"word": "Electricity",
+"start": 21.928,
+"end": 22.197
+},
+{
+"word": "cut",
+"start": 22.197,
+"end": 22.388
+},
+{
+"word": "tonight",
+"start": 22.388,
+"end": 22.631
+},
+{
+"word": "at",
+"start": 22.631,
+"end": 22.822
+},
+{
+"word": "nine",
+"start": 22.822,
+"end": 22.978
+},
+{
+"word": "thirty!",
+"start": 22.978,
+"end": 23.187
+},
+{
+"word": "Pay",
+"start": 23.447,
+"end": 23.534
+},
+{
+"word": "one",
+"start": 23.534,
+"end": 23.648
+},
+{
+"word": "hundred",
+"start": 23.648,
+"end": 23.915
+},
+{
+"word": "twenty",
+"start": 23.942,
+"end": 24.142
+},
+{
+"word": "rupees",
+"start": 24.142,
+"end": 24.455
+},
+{
+"word": "NOW!\"",
+"start": 24.455,
+"end": 24.663
+},
+{
+"word": "Grandpa",
+"start": 24.872,
+"end": 25.202
+},
+{
+"word": "panicked!",
+"start": 25.202,
+"end": 25.462
+},
+{
+"word": "His",
+"start": 25.636,
+"end": 25.827
+},
+{
+"word": "thumb",
+"start": 25.827,
+"end": 26.018
+},
+{
+"word": "hovered",
+"start": 26.018,
+"end": 26.244
+},
+{
+"word": "right",
+"start": 26.244,
+"end": 26.435
+},
+{
+"word": "over",
+"start": 26.435,
+"end": 26.591
+},
+{
+"word": "the",
+"start": 26.591,
+"end": 26.73
+},
+{
+"word": "pay",
+"start": 26.73,
+"end": 26.834
+},
+{
+"word": "button!",
+"start": 26.834,
+"end": 27.077
+},
+{
+"word": "Suddenly—Poof!",
+"start": 27.355,
+"end": 28.015
+},
+{
+"word": "Toto",
+"start": 28.345,
+"end": 28.38
+},
+{
+"word": "dropped",
+"start": 28.38,
+"end": 28.606
+},
+{
+"word": "straight",
+"start": 28.606,
+"end": 28.866
+},
+{
+"word": "onto",
+"start": 28.866,
+"end": 29.04
+},
+{
+"word": "the",
+"start": 29.04,
+"end": 29.179
+},
+{
+"word": "screen!",
+"start": 29.179,
+"end": 29.457
+},
+{
+"word": "First,",
+"start": 29.683,
+"end": 29.839
+},
+{
+"word": "Toto",
+"start": 30.013,
+"end": 30.134
+},
+{
+"word": "grabbed",
+"start": 30.134,
+"end": 30.343
+},
+{
+"word": "that",
+"start": 30.343,
+"end": 30.482
+},
+{
+"word": "evil",
+"start": 30.482,
+"end": 30.655
+},
+{
+"word": "red",
+"start": 30.655,
+"end": 30.829
+},
+{
+"word": "message",
+"start": 30.829,
+"end": 31.055
+},
+{
+"word": "and",
+"start": 31.055,
+"end": 31.194
+},
+{
+"word": "locked",
+"start": 31.194,
+"end": 31.333
+},
+{
+"word": "it",
+"start": 31.333,
+"end": 31.454
+},
+{
+"word": "inside",
+"start": 31.454,
+"end": 31.645
+},
+{
+"word": "a",
+"start": 31.645,
+"end": 31.784
+},
+{
+"word": "frosted",
+"start": 31.784,
+"end": 32.062
+},
+{
+"word": "glass",
+"start": 32.062,
+"end": 32.184
+},
+{
+"word": "Quarantine",
+"start": 32.184,
+"end": 32.548
+},
+{
+"word": "Box!",
+"start": 32.548,
+"end": 32.809
+},
+{
+"word": "You",
+"start": 33.069,
+"end": 33.156
+},
+{
+"word": "see,",
+"start": 33.156,
+"end": 33.347
+},
+{
+"word": "Toto",
+"start": 33.538,
+"end": 33.677
+},
+{
+"word": "splits",
+"start": 33.677,
+"end": 33.921
+},
+{
+"word": "his",
+"start": 33.921,
+"end": 34.077
+},
+{
+"word": "brain",
+"start": 34.077,
+"end": 34.233
+},
+{
+"word": "into",
+"start": 34.233,
+"end": 34.424
+},
+{
+"word": "two",
+"start": 34.424,
+"end": 34.581
+},
+{
+"word": "agents.",
+"start": 34.581,
+"end": 34.858
+},
+{
+"word": "The",
+"start": 35.102,
+"end": 35.188
+},
+{
+"word": "Quarantined",
+"start": 35.188,
+"end": 35.536
+},
+{
+"word": "Agent",
+"start": 35.536,
+"end": 35.709
+},
+{
+"word": "reads",
+"start": 35.709,
+"end": 35.901
+},
+{
+"word": "the",
+"start": 35.901,
+"end": 36.022
+},
+{
+"word": "dangerous",
+"start": 36.022,
+"end": 36.283
+},
+{
+"word": "text",
+"start": 36.283,
+"end": 36.508
+},
+{
+"word": "with",
+"start": 36.508,
+"end": 36.682
+},
+{
+"word": "zero",
+"start": 36.682,
+"end": 36.838
+},
+{
+"word": "tool",
+"start": 36.838,
+"end": 37.012
+},
+{
+"word": "access—no",
+"start": 37.082,
+"end": 37.498
+},
+{
+"word": "bank",
+"start": 37.498,
+"end": 37.655
+},
+{
+"word": "logins,",
+"start": 37.655,
+"end": 37.933
+},
+{
+"word": "no",
+"start": 38.106,
+"end": 38.176
+},
+{
+"word": "passwords,",
+"start": 38.176,
+"end": 38.471
+},
+{
+"word": "no",
+"start": 38.697,
+"end": 38.784
+},
+{
+"word": "Gmail",
+"start": 38.784,
+"end": 38.975
+},
+{
+"word": "APIs!",
+"start": 38.975,
+"end": 39.253
+},
+{
+"word": "Then,",
+"start": 39.6,
+"end": 39.791
+},
+{
+"word": "just",
+"start": 39.947,
+"end": 40.034
+},
+{
+"word": "as",
+"start": 40.034,
+"end": 40.191
+},
+{
+"word": "Grandpa's",
+"start": 40.191,
+"end": 40.573
+},
+{
+"word": "thumb",
+"start": 40.573,
+"end": 40.694
+},
+{
+"word": "moved",
+"start": 40.694,
+"end": 40.868
+},
+{
+"word": "again—Clang!",
+"start": 40.868,
+"end": 41.406
+},
+{
+"word": "Toto",
+"start": 41.632,
+"end": 41.823
+},
+{
+"word": "slammed",
+"start": 41.823,
+"end": 42.049
+},
+{
+"word": "down",
+"start": 42.049,
+"end": 42.205
+},
+{
+"word": "a",
+"start": 42.205,
+"end": 42.344
+},
+{
+"word": "giant",
+"start": 42.344,
+"end": 42.501
+},
+{
+"word": "ten-second",
+"start": 42.501,
+"end": 42.9
+},
+{
+"word": "Cognitive",
+"start": 42.9,
+"end": 43.282
+},
+{
+"word": "Cool-Down",
+"start": 43.282,
+"end": 43.543
+},
+{
+"word": "Shield!",
+"start": 43.543,
+"end": 43.855
+},
+{
+"word": "\"Take",
+"start": 44.116,
+"end": 44.237
+},
+{
+"word": "a",
+"start": 44.237,
+"end": 44.376
+},
+{
+"word": "breath!",
+"start": 44.376,
+"end": 44.55
+},
+{
+"word": "Genuine",
+"start": 44.863,
+"end": 45.158
+},
+{
+"word": "power",
+"start": 45.158,
+"end": 45.366
+},
+{
+"word": "boards",
+"start": 45.366,
+"end": 45.575
+},
+{
+"word": "never",
+"start": 45.575,
+"end": 45.783
+},
+{
+"word": "cut",
+"start": 45.783,
+"end": 45.957
+},
+{
+"word": "electricity",
+"start": 46.078,
+"end": 46.374
+},
+{
+"word": "via",
+"start": 46.374,
+"end": 46.599
+},
+{
+"word": "SMS!\"",
+"start": 46.599,
+"end": 46.947
+},
+{
+"word": "The",
+"start": 47.242,
+"end": 47.346
+},
+{
+"word": "villain",
+"start": 47.346,
+"end": 47.485
+},
+{
+"word": "tried",
+"start": 47.485,
+"end": 47.694
+},
+{
+"word": "one",
+"start": 47.694,
+"end": 47.85
+},
+{
+"word": "last",
+"start": 47.85,
+"end": 48.024
+},
+{
+"word": "trick—a",
+"start": 48.171,
+"end": 48.354
+},
+{
+"word": "sneaky",
+"start": 48.354,
+"end": 48.527
+},
+{
+"word": "UPI",
+"start": 48.527,
+"end": 48.875
+},
+{
+"word": "deep",
+"start": 48.875,
+"end": 48.996
+},
+{
+"word": "link",
+"start": 48.996,
+"end": 49.118
+},
+{
+"word": "to",
+"start": 49.118,
+"end": 49.274
+},
+{
+"word": "steal",
+"start": 49.274,
+"end": 49.413
+},
+{
+"word": "the",
+"start": 49.413,
+"end": 49.552
+},
+{
+"word": "one-time",
+"start": 49.552,
+"end": 49.795
+},
+{
+"word": "password!",
+"start": 49.795,
+"end": 50.108
+},
+{
+"word": "Zap!",
+"start": 50.421,
+"end": 50.629
+},
+{
+"word": "Toto",
+"start": 50.777,
+"end": 51.028
+},
+{
+"word": "masked",
+"start": 51.028,
+"end": 51.254
+},
+{
+"word": "the",
+"start": 51.254,
+"end": 51.393
+},
+{
+"word": "OTP",
+"start": 51.393,
+"end": 51.723
+},
+{
+"word": "into",
+"start": 51.723,
+"end": 51.897
+},
+{
+"word": "hidden",
+"start": 51.897,
+"end": 52.071
+},
+{
+"word": "dots",
+"start": 52.071,
+"end": 52.296
+},
+{
+"word": "and",
+"start": 52.296,
+"end": 52.401
+},
+{
+"word": "shredded",
+"start": 52.401,
+"end": 52.609
+},
+{
+"word": "the",
+"start": 52.609,
+"end": 52.748
+},
+{
+"word": "fake",
+"start": 52.748,
+"end": 52.869
+},
+{
+"word": "payment",
+"start": 52.869,
+"end": 53.078
+},
+{
+"word": "link!",
+"start": 53.078,
+"end": 53.338
+},
+{
+"word": "Every",
+"start": 53.582,
+"end": 53.668
+},
+{
+"word": "single",
+"start": 53.668,
+"end": 53.912
+},
+{
+"word": "check",
+"start": 53.912,
+"end": 54.085
+},
+{
+"word": "ran",
+"start": 54.085,
+"end": 54.259
+},
+{
+"word": "locally",
+"start": 54.259,
+"end": 54.537
+},
+{
+"word": "on-device",
+"start": 54.537,
+"end": 54.849
+},
+{
+"word": "in",
+"start": 54.849,
+"end": 55.006
+},
+{
+"word": "six",
+"start": 55.006,
+"end": 55.145
+},
+{
+"word": "milliseconds,",
+"start": 55.145,
+"end": 55.579
+},
+{
+"word": "verified",
+"start": 55.753,
+"end": 56.013
+},
+{
+"word": "by",
+"start": 56.013,
+"end": 56.204
+},
+{
+"word": "Denning's",
+"start": 56.204,
+"end": 56.43
+},
+{
+"word": "Security",
+"start": 56.482,
+"end": 56.708
+},
+{
+"word": "Lattice",
+"start": 56.708,
+"end": 57.021
+},
+{
+"word": "and",
+"start": 57.021,
+"end": 57.125
+},
+{
+"word": "sealed",
+"start": 57.125,
+"end": 57.298
+},
+{
+"word": "in",
+"start": 57.298,
+"end": 57.403
+},
+{
+"word": "a",
+"start": 57.403,
+"end": 57.507
+},
+{
+"word": "cryptographic",
+"start": 57.507,
+"end": 57.802
+},
+{
+"word": "enclave—all",
+"start": 57.802,
+"end": 58.375
+},
+{
+"word": "for",
+"start": 58.375,
+"end": 58.532
+},
+{
+"word": "zero",
+"start": 58.532,
+"end": 58.688
+},
+{
+"word": "dollars!",
+"start": 58.688,
+"end": 59.018
+},
+{
+"word": "Grandpa's",
+"start": 59.296,
+"end": 59.643
+},
+{
+"word": "vault",
+"start": 59.643,
+"end": 59.747
+},
+{
+"word": "stayed",
+"start": 59.747,
+"end": 59.956
+},
+{
+"word": "safe,",
+"start": 59.956,
+"end": 60.251
+},
+{
+"word": "and",
+"start": 60.355,
+"end": 60.442
+},
+{
+"word": "the",
+"start": 60.442,
+"end": 60.529
+},
+{
+"word": "scammer",
+"start": 60.529,
+"end": 60.807
+},
+{
+"word": "got",
+"start": 60.807,
+"end": 60.911
+},
+{
+"word": "blocked!",
+"start": 60.911,
+"end": 61.189
+},
+{
+"word": "Download",
+"start": 61.467,
+"end": 61.658
+},
+{
+"word": "Toto",
+"start": 61.684,
+"end": 61.936
+},
+{
+"word": "today.",
+"start": 61.936,
+"end": 62.196
+},
+{
+"word": "Your",
+"start": 62.492,
+"end": 62.578
+},
+{
+"word": "thumb",
+"start": 62.578,
+"end": 62.787
+},
+{
+"word": "will",
+"start": 62.787,
+"end": 62.926
+},
+{
+"word": "thank",
+"start": 62.926,
+"end": 63.099
+},
+{
+"word": "you.",
+"start": 63.099,
+"end": 63.256
+}
+]

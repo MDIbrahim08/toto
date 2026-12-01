@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Meet TOTO | Live Voice AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050505;
+      --text: #FFFFFF;
+      --muted: rgba(255, 255, 255, 0.78);
+      --champagne: #E2C696;
+      --sage: #9CC2B3;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+
+    /* Full-Bleed 1080p Ambient Looping Toto Entry Video */
+    .toto-video-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background: #050505;
+    }
+    .toto-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 62% center;
+    }
+    .toto-video-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(5, 5, 5, 0.92) 0%,
+        rgba(5, 5, 5, 0.72) 36%,
+        rgba(5, 5, 5, 0.22) 64%,
+        rgba(5, 5, 5, 0.05) 100%
+      );
+    }
+
+    /* Minimal Top Navigation — Clean Brand Only */
+    .toto-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 44px;
+    }
+    .toto-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #FFFFFF;
+      text-decoration: none;
+      text-shadow: 0 2px 12px rgba(0,0,0,0.8);
+    }
+    .brand-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid rgba(226, 198, 150, 0.75);
+      box-shadow: 0 0 14px rgba(226, 198, 150, 0.45);
+    }
+
+    /* Left-Aligned Voice Stage — Clean Floating Typography (No Card Box) */
+    .toto-stage {
+      position: relative;
+      z-index: 10;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 80px 64px 48px;
+    }
+
+    .side-panel {
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    /* Orb & Waveform Row */
+    .orb-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .orb-wrap {
+      position: relative;
+      width: 72px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .orb-ring-outer {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      animation: spinSlow 14s linear infinite;
+    }
+    .orb-ring-inner {
+      position: absolute;
+      inset: 8px;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(226, 198, 150, 0.55);
+      animation: spinSlow 9s linear infinite reverse;
+    }
+    .orb-core {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 30%, rgba(255,255,255,0.98), rgba(226,198,150,0.75) 52%, rgba(156,194,179,0.45) 100%);
+      box-shadow: 0 0 28px rgba(226, 198, 150, 0.5), inset 0 0 12px rgba(255, 255, 255, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .orb-wrap.listening .orb-core {
+      transform: scale(1.14);
+      box-shadow: 0 0 46px rgba(96, 165, 250, 0.9), inset 0 0 14px rgba(255,255,255,0.95);
+    }
+    .orb-wrap.speaking .orb-core {
+      transform: scale(1.18);
+      box-shadow: 0 0 54px rgba(156, 194, 179, 0.95), inset 0 0 16px rgba(255,255,255,0.95);
+    }
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+
+    .waveform {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      height: 18px;
+    }
+    .waveform span {
+      width: 2.5px;
+      height: 5px;
+      border-radius: 99px;
+      background: #0F172A;
+    }
+    .orb-wrap.speaking .waveform span,
+    .orb-wrap.listening .waveform span {
+      animation: wavePulse 0.65s ease-in-out infinite;
+    }
+    .waveform span:nth-child(2) { animation-delay: 0.1s; }
+    .waveform span:nth-child(3) { animation-delay: 0.2s; }
+    .waveform span:nth-child(4) { animation-delay: 0.3s; }
+    .waveform span:nth-child(5) { animation-delay: 0.15s; }
+    @keyframes wavePulse {
+      0%, 100% { height: 5px; }
+      50% { height: 18px; }
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 11px;
+      font-family: var(--font-mono);
+      color: var(--sage);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    }
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sage);
+      box-shadow: 0 0 8px var(--sage);
+    }
+
+    /* Clean Floating Text */
+    .toto-eyebrow {
+      font-size: 11px;
+      font-family: var(--font-mono);
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin-bottom: 8px;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.9);
+    }
+    .toto-name {
+      font-size: 64px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 0.94;
+      margin-bottom: 14px;
+      text-shadow: 0 4px 28px rgba(0,0,0,0.95);
+    }
+    .toto-desc {
+      font-size: 15px;
+      line-height: 1.62;
+      color: var(--muted);
+      margin-bottom: 28px;
+      max-width: 420px;
+      text-shadow: 0 2px 12px rgba(0,0,0,0.92);
+    }
+
+    /* Apple / Modern Dashboard Professional Button System */
+    .actions-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .glass-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      background: #FFFFFF;
+      color: #0A0A0A;
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 4px 14px rgba(0, 0, 0, 0.15);
+      transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+      outline: none;
+    }
+    .glass-btn:hover {
+      background: #EAEAEA;
+      color: #000000;
+      border-color: #FFFFFF;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    }
+    .glass-btn:active {
+      transform: scale(0.98);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+    .glass-btn.connected {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(14px);
+    }
+    .glass-btn.connected:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    /* Danger / End Session Button — Restrained Red */
+    .glass-btn-danger {
+      background: rgba(239, 68, 68, 0.12) !important;
+      color: #EF4444 !important;
+      border: 1px solid rgba(239, 68, 68, 0.28) !important;
+      backdrop-filter: blur(14px) !important;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2) !important;
+    }
+    .glass-btn-danger:hover {
+      background: rgba(239, 68, 68, 0.22) !important;
+      color: #F87171 !important;
+      border-color: rgba(239, 68, 68, 0.45) !important;
+      transform: translateY(-1px) !important;
+    }
+    .glass-btn-danger:active {
+      transform: scale(0.98) !important;
+    }
+
+    /* Subtitle Caption Pill */
+    .live-caption {
+      margin-top: 22px;
+      padding: 14px 20px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(20px);
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #F8FAFC;
+      display: none;
+      max-width: 430px;
+      box-shadow: 0 12px 36px rgba(0,0,0,0.55);
+      animation: fadeIn 0.25s ease;
+    }
+    .live-caption.visible { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .toto-nav { padding: 18px 22px; }
+      .side-panel { max-width: 100%; }
+      .toto-video { object-position: center 30%; }
+      .toto-video-overlay {
+        background: linear-gradient(180deg, rgba(5,5,5,0.2) 0%, rgba(5,5,5,0.6) 50%, rgba(5,5,5,0.98) 100%);
+      }
+      .toto-stage {
+        align-items: flex-end;
+        padding: 24px 24px 34px;
+      }
+      .toto-name { font-size: 46px; }
+      .glass-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1080p Ambient Looping Toto Video -->
+  <div class="toto-video-bg" aria-hidden="true">
+    <video class="toto-video" src="/toto_entry.mp4" autoplay loop muted playsinline></video>
+    <div class="toto-video-overlay"></div>
+  </div>
+
+  <!-- Minimal Top Navigation -->
+  <nav class="toto-nav">
+    <a class="toto-brand" href="/toto">
+      <img src="/toto_mascot.jpg" alt="Toto Logo" class="brand-avatar">
+      <span>TOTO</span>
+    </a>
+  </nav>
+
+  <!-- Left-Aligned Voice-to-Voice Stage (No Card Box, Clean Floating Text) -->
+  <main class="toto-stage">
+    <section class="side-panel">
+      
+      <div class="orb-row">
+        <div id="orb-wrap" class="orb-wrap" onclick="handleConnect()" title="Toto Cyber Guardian">
+          <div class="orb-ring-outer"></div>
+          <div class="orb-ring-inner"></div>
+          <div class="orb-core">
+            <div class="waveform">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span id="status-label">Online</span>
+        </div>
+      </div>
+
+      <div class="toto-eyebrow">LIVE AI CYBER GUARDIAN</div>
+      <h1 class="toto-name">TOTO</h1>
+      <p class="toto-desc">
+        Speak naturally with Toto. Ask anything about phishing, scams, or online safety. Tap the button or say "End Session" anytime!
+      </p>
+
+      <div class="actions-row">
+        <button id="connect-btn" class="glass-btn" onclick="handleConnect()">
+          <span id="btn-label">Connect to Toto</span>
+        </button>
+
+        <button id="end-btn" class="glass-btn glass-btn-danger" onclick="endSession(false)" style="display:none;" title="End session">
+          <span>End Session</span>
+        </button>
+      </div>
+
+      <div id="live-caption" class="live-caption"></div>
+
+    </section>
+  </main>
+
+  <audio id="toto-audio" style="display:none"></audio>
+
+  <script>
+    const history = [];
+    let isConnected = false;
+    let isListening = false;
+    let isSpeaking = false;
+    let recognition = null;
+    let speechSilenceTimer = null;
+    let currentInterim = "";
+    let autoListenDelayTimer = null;
+    const audioEl = document.getElementById("toto-audio");
+
+    function setVisual(mode, statusText, btnText) {
+      const orb = document.getElementById("orb-wrap");
+      const btn = document.getElementById("connect-btn");
+      orb.classList.remove("listening", "speaking");
+
+      if (mode === "listening") {
+        orb.classList.add("listening");
+      } else if (mode === "speaking") {
+        orb.classList.add("speaking");
+      }
+      
+      if (isConnected) {
+        btn.classList.add("connected");
+      } else {
+        btn.classList.remove("connected");
+      }
+
+      document.getElementById("status-label").textContent = statusText;
+      if (btnText) {
+        document.getElementById("btn-label").textContent = btnText;
+      }
+    }
+
+    function showCaption(text) {
+      const cap = document.getElementById("live-caption");
+      if (!text) {
+        cap.classList.remove("visible");
+        return;
+      }
+      cap.textContent = text;
+      cap.classList.add("visible");
+    }
+
+    function stopTotoSpeech() {
+      if (isSpeaking) {
+        audioEl.pause();
+        audioEl.currentTime = 0;
+        isSpeaking = false;
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      }
+    }
+
+    function stopListening() {
+      if (recognition) {
+        try { recognition.abort(); } catch(e) {}
+      }
+      isListening = false;
+      currentInterim = "";
+      if (speechSilenceTimer) {
+        clearTimeout(speechSilenceTimer);
+        speechSilenceTimer = null;
+      }
+      if (autoListenDelayTimer) {
+        clearTimeout(autoListenDelayTimer);
+        autoListenDelayTimer = null;
+      }
+    }
+
+    function startListening() {
+      if (!isConnected || isSpeaking) return;
+      stopListening();
+      recognition = initSpeechRecognition();
+      if (!recognition) return;
+      
+      try {
+        recognition.start();
+        isListening = true;
+        setVisual("listening", "Listening...", "Connected (Hands-Free)");
+        showCaption("Listening... Speak anytime. Auto-detects when you finish.");
+      } catch(e) {
+        console.warn("Recognition start error:", e);
+      }
+    }
+
+    function initSpeechRecognition() {
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRec) {
+        showCaption("Live speech requires Google Chrome or Microsoft Edge.");
+        return null;
+      }
+
+      const rec = new SpeechRec();
+      rec.lang = "en-US";
+      rec.continuous = true;
+      rec.interimResults = true;
+      rec.maxAlternatives = 1;
+
+      rec.onresult = (event) => {
+        // Strict guard: NEVER process input while Toto is speaking
+        if (isSpeaking || !isConnected) return;
+
+        // Accumulate full transcript across all speech chunks
+        let fullTranscript = "";
+        for (let i = 0; i < event.results.length; ++i) {
+          fullTranscript += event.results[i][0].transcript + " ";
+        }
+
+        const transcript = fullTranscript.trim();
+        if (!transcript) return;
+
+        // Filter out phantom 1-2 character background noise or breathing
+        const cleanWords = transcript.toLowerCase().split(/\s+/).filter(Boolean);
+        const noiseOnly = ["you", "huh", "um", "ah", "hmm", "oh", "yeah"];
+        if (cleanWords.length === 1 && (noiseOnly.includes(cleanWords[0]) || transcript.length < 3)) {
+          return;
+        }
+
+        showCaption(transcript);
+        currentInterim = transcript;
+
+        // Check if user spoke voice end session command
+        if (isEndSessionCommand(transcript)) {
+          stopListening();
+          endSession(true);
+          return;
+        }
+
+        if (speechSilenceTimer) clearTimeout(speechSilenceTimer);
+
+        // Smart Silence Detection: check if sentence ends with trailing connective words
+        const lastWord = cleanWords[cleanWords.length - 1].replace(/[^a-z]/g, "");
+        const connectiveWords = ["and", "to", "the", "that", "wish", "tell", "greet", "or", "so", "with", "for", "is", "of", "in", "my", "our", "their", "there", "a", "an", "about", "called", "named", "respected", "dr", "mr", "mrs", "ms"];
+        
+        // 2.2s of silence for normal pauses, 3.4s if ending on connective word (gives natural speaking time)
+        const silenceDelay = connectiveWords.includes(lastWord) ? 3400 : 2200;
+
+        speechSilenceTimer = setTimeout(() => {
+          if (currentInterim && !isSpeaking && isConnected) {
+            const toSend = currentInterim.trim();
+            currentInterim = "";
+            stopListening();
+            if (isEndSessionCommand(toSend)) {
+              endSession(true);
+            } else {
+              handleUserUtterance(toSend);
+            }
+          }
+        }, silenceDelay);
+      };
+
+      rec.onerror = (e) => {
+        console.warn("Speech error:", e.error);
+        if (e.error === 'not-allowed') {
+          showCaption("Microphone access was blocked. Please allow mic in browser settings.");
+          setVisual("idle", "Mic Blocked", "Connect to Toto");
+        }
+      };
+
+      rec.onend = () => {
+        isListening = false;
+        // Automatic hands-free re-listen if still connected and Toto is not speaking
+        if (isConnected && !isSpeaking) {
+          if (autoListenDelayTimer) clearTimeout(autoListenDelayTimer);
+          autoListenDelayTimer = setTimeout(() => {
+            if (isConnected && !isSpeaking && !isListening) {
+              startListening();
+            }
+          }, 300);
+        }
+      };
+
+      return rec;
+    }
+
+    function isEndSessionCommand(text) {
+      if (!text) return false;
+      const clean = text.toLowerCase().replace(/[^a-z0-9\s]/g, " ").trim();
+      const patterns = [
+        /\b(end|stop|terminate|close|finish|kill|quit|exit)\s+(the\s+)?session\b/,
+        /\b(end|stop|terminate|close)\s+(the\s+)?call\b/,
+        /\b(bye|goodbye|see you|adios)\s*(toto|buddy)?\b/,
+        /\b(disconnect|hang\s*up|shut\s*down)\b/,
+        /\btoto\s+(stop|bye|goodbye|disconnect|end\s+session|shut\s*down)\b/
+      ];
+      return patterns.some(p => p.test(clean));
+    }
+
+    function endSession(byVoice = false) {
+      console.log("Ending session, byVoice:", byVoice);
+      // 1. Immediately silence audio and stop mic
+      stopTotoSpeech();
+      stopListening();
+      if (recognition) {
+        try { recognition.abort(); } catch(e) {}
+        recognition = null;
+      }
+
+      isConnected = false;
+      isListening = false;
+      isSpeaking = false;
+      currentInterim = "";
+      if (speechSilenceTimer) clearTimeout(speechSilenceTimer);
+      if (autoListenDelayTimer) clearTimeout(autoListenDelayTimer);
+
+      // 2. Reset UI buttons and status
+      const endBtn = document.getElementById("end-btn");
+      if (endBtn) endBtn.style.display = "none";
+
+      const connectBtn = document.getElementById("connect-btn");
+      if (connectBtn) connectBtn.classList.remove("connected");
+      document.getElementById("btn-label").textContent = "Connect to Toto";
+      document.getElementById("status-label").textContent = "Offline";
+
+      const orb = document.getElementById("orb-wrap");
+      if (orb) orb.classList.remove("listening", "speaking");
+
+      if (byVoice) {
+        showCaption("Session ended by voice command. See you soon!");
+      } else {
+        showCaption("Session ended. Tap 'Connect to Toto' whenever you want to talk!");
+      }
+
+      setTimeout(() => {
+        showCaption("");
+      }, 3500);
+    }
+
+    async function handleConnect() {
+      // If Toto is currently speaking, user tap pauses speaking and enters listening
+      if (isSpeaking) {
+        stopTotoSpeech();
+        startListening();
+        return;
+      }
+
+      // If already connected, tap toggles listening
+      if (isConnected) {
+        if (isListening) {
+          // If already listening, manual tap forces immediate submit if text exists
+          const toSend = currentInterim.trim();
+          if (toSend && toSend.length >= 2) {
+            stopListening();
+            handleUserUtterance(toSend);
+            return;
+          }
+        }
+        startListening();
+        return;
+      }
+
+      // Connecting for the first time
+      setVisual("idle", "Connecting...", "Connecting...");
+
+      // Request mic permission
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        stream.getTracks().forEach(t => t.stop()); // permission granted
+      } catch(e) {
+        setVisual("idle", "Mic Access Required", "Connect to Toto");
+        showCaption("Please allow microphone access to talk with Toto.");
+        return;
+      }
+
+      isConnected = true;
+      const endBtn = document.getElementById("end-btn");
+      if (endBtn) endBtn.style.display = "inline-flex";
+      setVisual("speaking", "Speaking...", "Connected (Hands-Free)");
+
+      // Initial friendly greeting from Toto
+      const greeting = "Hey there! I'm Toto, your cyber guardian. How can I help you stay safe online?";
+      showCaption(greeting);
+      await playTotoVoice(greeting);
+    }
+
+    async function handleUserUtterance(userSpeech) {
+      if (!userSpeech || !userSpeech.trim()) {
+        if (isConnected && !isSpeaking) startListening();
+        return;
+      }
+      if (isEndSessionCommand(userSpeech)) {
+        endSession(true);
+        return;
+      }
+
+      // Turn OFF mic while thinking and answering
+      stopListening();
+      setVisual("idle", "Thinking...", "Connected (Hands-Free)");
+      showCaption(userSpeech);
+
+      try {
+        const res = await fetch("/api/toto/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question: userSpeech, history }),
+        });
+        const data = await res.json();
+        const reply = data.reply || "Hey! Could you repeat that for me?";
+        history.push({ role: "user", content: userSpeech }, { role: "assistant", content: reply });
+        showCaption(reply);
+        await playTotoVoice(reply);
+      } catch (e) {
+        showCaption("Connection issue. Resuming listening...");
+        setTimeout(() => {
+          if (isConnected && !isSpeaking) startListening();
+        }, 1200);
+      }
+    }
+
+    async function playTotoVoice(text) {
+      // MUTE microphone during audio playback (strictly NO echo or self-interruption)
+      stopListening();
+      isSpeaking = true;
+      setVisual("speaking", "Speaking...", "Connected (Hands-Free)");
+
+      try {
+        const ttsRes = await fetch("/api/toto/tts", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text, voiceId: "cgSgspJ2msm6clMCkdW9" }),
+        });
+        if (!ttsRes.ok) throw new Error("TTS failed");
+        const blob = await ttsRes.blob();
+        const url = URL.createObjectURL(blob);
+        audioEl.src = url;
+
+        audioEl.onended = () => {
+          isSpeaking = false;
+          currentInterim = "";
+          if (speechSilenceTimer) clearTimeout(speechSilenceTimer);
+
+          // Fully Automatic: after Toto finishes speaking + 500ms echo quiet buffer, AUTOMATICALLY RESUME LISTENING!
+          if (isConnected) {
+            setVisual("listening", "Listening...", "Connected (Hands-Free)");
+            showCaption("Listening to you... (Speak naturally)");
+            if (autoListenDelayTimer) clearTimeout(autoListenDelayTimer);
+            autoListenDelayTimer = setTimeout(() => {
+              if (isConnected && !isSpeaking) {
+                startListening();
+              }
+            }, 500);
+          }
+        };
+
+        await audioEl.play();
+      } catch (e) {
+        console.warn("Playback error:", e);
+        isSpeaking = false;
+        if (isConnected) {
+          setTimeout(() => {
+            if (isConnected && !isSpeaking) startListening();
+          }, 500);
+        }
+      }
+    }
+  </script>
+</body>
+</html>

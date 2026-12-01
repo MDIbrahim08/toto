@@ -1,0 +1,134 @@
+[
+ {
+  "t": 0.434,
+  "name": "click",
+  "vol": 1.0,
+  "shot": 1
+ },
+ {
+  "t": 2.744,
+  "name": "boom",
+  "vol": 1.0,
+  "shot": 2
+ },
+ {
+  "t": 4.129,
+  "name": "whoosh",
+  "vol": 1.0,
+  "shot": 3
+ },
+ {
+  "t": 6.077,
+  "name": "alarm",
+  "vol": 1.0,
+  "shot": 4
+ },
+ {
+  "t": 9.118,
+  "name": "poof",
+  "vol": 1.0,
+  "shot": 5
+ },
+ {
+  "t": 11.428,
+  "name": "gasp",
+  "vol": 1.0,
+  "shot": 6
+ },
+ {
+  "t": 13.86,
+  "name": "buzzer",
+  "vol": 1.0,
+  "shot": 7
+ },
+ {
+  "t": 15.488,
+  "name": "sparkle",
+  "vol": 1.0,
+  "shot": 8
+ },
+ {
+  "t": 20.338,
+  "name": "whoosh",
+  "vol": 1.0,
+  "shot": 9
+ },
+ {
+  "t": 21.292,
+  "name": "glitch",
+  "vol": 1.0,
+  "shot": 10
+ },
+ {
+  "t": 25.636,
+  "name": "gasp",
+  "vol": 1.0,
+  "shot": 11
+ },
+ {
+  "t": 27.455,
+  "name": "poof",
+  "vol": 1.0,
+  "shot": 12
+ },
+ {
+  "t": 31.333,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 13
+ },
+ {
+  "t": 33.169,
+  "name": "pop",
+  "vol": 1.0,
+  "shot": 14
+ },
+ {
+  "t": 36.682,
+  "name": "click",
+  "vol": 1.0,
+  "shot": 15
+ },
+ {
+  "t": 40.868,
+  "name": "bonk",
+  "vol": 1.0,
+  "shot": 16
+ },
+ {
+  "t": 44.216,
+  "name": "ding",
+  "vol": 1.0,
+  "shot": 17
+ },
+ {
+  "t": 48.527,
+  "name": "glitch",
+  "vol": 1.0,
+  "shot": 18
+ },
+ {
+  "t": 50.777,
+  "name": "sparkle",
+  "vol": 1.0,
+  "shot": 19
+ },
+ {
+  "t": 56.708,
+  "name": "coin",
+  "vol": 1.0,
+  "shot": 20
+ },
+ {
+  "t": 59.396,
+  "name": "cheer",
+  "vol": 1.0,
+  "shot": 21
+ },
+ {
+  "t": 61.567,
+  "name": "ding",
+  "vol": 1.0,
+  "shot": 22
+ }
+]

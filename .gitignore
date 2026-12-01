@@ -1,0 +1,19 @@
+# Never commit plaintext environment or secret files
+.env
+**/.env
+.env.local
+**/.env.local
+*.key
+*.pem
+
+# Python & Node artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+**/node_modules/
+dist/
+
+# Large intermediate video build frames
+kendel_video_build/

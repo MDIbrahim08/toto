@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.trustos.guardian">
+
+    <!-- Zero-API Permissions: No READ_SMS, No Gmail API, No Bank Credentials -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="false"
+        android:label="TrustOS Guardian"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+
+        <!-- 1. Passive Notification Listener Service (Auto-captures SMS/WhatsApp/Bank banners) -->
+        <service
+            android:name=".TrustOSNotificationListener"
+            android:label="TrustOS Cognitive Shield"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- 2. Floating Cognitive Cool-Down Overlay Service -->
+        <service
+            android:name=".CognitiveCoolDownOverlay"
+            android:exported="false" />
+
+        <!-- 3. Intent-Level UPI Deep-Link Interceptor (upi://pay) -->
+        <activity
+            android:name=".UpiIntentGuardActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="upi" android:host="pay" />
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>
+
