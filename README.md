@@ -11,11 +11,11 @@
 
 ## Product Launch Demo (With Audio)
 
-> Unmute the player below to watch the full **TrustOS & Toto** product walkthrough with voiceover and audio.
+> Click the preview below to watch the full **TrustOS & Toto** product walkthrough with voiceover and audio.
 
-https://github.com/MDIbrahim08/toto/raw/main/trust_os/TrustOS_Product_Demo.mp4
+[![TrustOS & Toto Product Demo](trust_os/demo_poster.png)](https://github.com/MDIbrahim08/toto/raw/main/trust_os/TrustOS_Product_Demo.mp4)
 
-*(Direct download/stream: [TrustOS_Product_Demo.mp4](https://github.com/MDIbrahim08/toto/raw/main/trust_os/TrustOS_Product_Demo.mp4))*
+*(Direct MP4 stream: [TrustOS_Product_Demo.mp4](https://github.com/MDIbrahim08/toto/raw/main/trust_os/TrustOS_Product_Demo.mp4))*
 
 ---
 
